@@ -4,14 +4,62 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Thank You — TREVITA by Cybercity &amp; KONU</title>
+  <!-- Direct-access guard: redirect to home if opened without submitting Book a Site Visit -->
+  <script>
+    (function () {
+      var p = window.location.pathname || '/';
+      var homeUrl = '/';
+      if (/^\/triveta(\/|$)/i.test(p)) {
+        homeUrl = '/triveta/';
+      } else if (/\/thank-you(?:\.html)?\/?$/i.test(p)) {
+        var base = p.replace(/\/thank-you(?:\.html)?\/?$/i, '');
+        homeUrl = base ? base + '/' : '/';
+      }
+      window.__trevitaHomeUrl = homeUrl;
+
+      var allowed = false;
+      try {
+        var raw = sessionStorage.getItem('trevita_lead_submitted');
+        var ts = Number(raw || '0');
+        if (ts && (Date.now() - ts) < 10 * 60 * 1000) {
+          allowed = true;
+          sessionStorage.removeItem('trevita_lead_submitted');
+        }
+      } catch (_e) {}
+
+      if (!allowed && document.referrer) {
+        try {
+          var refHost = new URL(document.referrer).hostname;
+          if (refHost === 'crm.zoho.in' || refHost.endsWith('.zoho.in')) {
+            allowed = true;
+          }
+        } catch (_e) {}
+      }
+
+      window.__trevitaThankYouAllowed = allowed;
+      if (!allowed) {
+        document.documentElement.style.visibility = 'hidden';
+        window.location.replace(homeUrl);
+      }
+    })();
+  </script>
   <!-- Google Tag Manager -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    if (window.__trevitaThankYouAllowed) {
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    }
   </script>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZKBF4XM"></script>
+  <script>
+    if (window.__trevitaThankYouAllowed) {
+      var gtmScript = document.createElement('script');
+      gtmScript.async = true;
+      gtmScript.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MZKBF4XM';
+      document.head.appendChild(gtmScript);
+    }
+  </script>
   <!-- End Google Tag Manager -->
   <meta name="description" content="Thank you for booking a site visit at TREVITA by Cybercity. The KONU sales team will reach you soon.">
   <meta name="robots" content="noindex, follow">
@@ -99,7 +147,8 @@
 
       <div class="mt-9">
         <a
-          href="/"
+          id="back-to-home-btn"
+          href="./"
           class="inline-flex items-center justify-center px-8 py-3.5 bg-onyx text-[#FAFAF7] text-xs font-bold uppercase tracking-widest hover:bg-charcoal transition-colors border border-onyx whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-onyx"
         >
           Back to Home
@@ -109,6 +158,12 @@
   </main>
   <input type="hidden" name="zc_gad" id="zc_gad" value="">
   <script>
+    (function () {
+      var btn = document.getElementById('back-to-home-btn');
+      if (btn && window.__trevitaHomeUrl) {
+        btn.setAttribute('href', window.__trevitaHomeUrl);
+      }
+    })();
     window._wFa_ajax_will_be_replaced = false;
     window._wfa_fstprtcken = window._wfa_fstprtcken || {};
     window._wfa_fstprtcken[1320106000002826028] = true;

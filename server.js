@@ -17,6 +17,7 @@ function sendHtmlFile(req, res, filePath) {
   const acceptEncoding = req.headers['accept-encoding'] || '';
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
   res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+  res.setHeader('X-Trevita-Page', filePath === thankYouPath ? 'thank-you' : 'home');
   res.setHeader('Vary', 'Accept-Encoding');
 
   if (acceptEncoding.includes('gzip')) {
@@ -80,8 +81,7 @@ app.use(
   })
 );
 
-app.get('/thank-you', (req, res) => sendHtmlFile(req, res, thankYouPath));
-app.get('/thank-you.html', (req, res) => sendHtmlFile(req, res, thankYouPath));
+app.all(/^\/(?:triveta\/)?thank-you(?:\.html)?\/?$/i, (req, res) => sendHtmlFile(req, res, thankYouPath));
 app.get('/code.html', (req, res) => sendHtmlFile(req, res, htmlPath));
 app.get('/', (req, res) => sendHtmlFile(req, res, htmlPath));
 app.use(express.static(__dirname, { index: false }));
