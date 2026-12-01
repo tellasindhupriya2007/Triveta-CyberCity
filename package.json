@@ -6,10 +6,15 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "node -e \"console.log('Static site ready')\"",
+    "build": "tailwindcss -c tailwind.config.cjs -i src/input.css -o assets/styles.css --minify",
     "lint": "node --check server.js"
   },
   "dependencies": {
     "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/container-queries": "0.1",
+    "@tailwindcss/forms": "0.5",
+    "tailwindcss": "3"
   }
 }

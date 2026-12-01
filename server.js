@@ -44,6 +44,34 @@ app.get('/sitemap.xml', (req, res) => {
 </urlset>`);
 });
 
+const stylesPath = path.join(__dirname, 'assets', 'styles.css');
+let cachedStyles = null;
+let cachedStylesGzip = null;
+
+function getStylesPayload() {
+  if (!cachedStyles && fs.existsSync(stylesPath)) {
+    cachedStyles = fs.readFileSync(stylesPath);
+    cachedStylesGzip = zlib.gzipSync(cachedStyles);
+  }
+  return { raw: cachedStyles, gzip: cachedStylesGzip };
+}
+
+app.get('/assets/styles.css', (req, res) => {
+  const { raw, gzip } = getStylesPayload();
+  if (!raw) {
+    return res.status(404).send('Stylesheet not built');
+  }
+  const acceptEncoding = req.headers['accept-encoding'] || '';
+  res.setHeader('Content-Type', 'text/css; charset=utf-8');
+  res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+  res.setHeader('Vary', 'Accept-Encoding');
+  if (acceptEncoding.includes('gzip') && gzip) {
+    res.setHeader('Content-Encoding', 'gzip');
+    return res.send(gzip);
+  }
+  return res.send(raw);
+});
+
 app.use(
   '/assets/images',
   express.static(path.join(__dirname, 'assets', 'images'), {

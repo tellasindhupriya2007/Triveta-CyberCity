@@ -27,11 +27,15 @@
 <meta name="twitter:title" content="TREVITA by Cybercity — Luxury 3 &amp; 4 BHK Homes in Kondapur">
 <meta name="twitter:description" content="Explore TREVITA by Cybercity opposite Botanical Garden, Kondapur, Hyderabad. Luxury 3 &amp; 4 BHK homes, 60,000 sq.ft. clubhouse, and rooftop skyline deck.">
 <meta name="twitter:image" content="/assets/images/hero-towers.webp">
-<link rel="preload" as="image" type="image/webp" href="/assets/images/hero-towers.webp" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="/assets/images/hero-towers.webp" imagesrcset="/assets/images/hero-towers-800.webp 800w, /assets/images/hero-towers.webp 1376w" imagesizes="100vw" fetchpriority="high">
 <link href="https://fonts.googleapis.com" rel="preconnect">
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&amp;family=Manrope:wght@200;300;400;500;600;700&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="/assets/styles.css?v=2">
+<link rel="stylesheet" href="/assets/styles.css?v=2">
+<style>html,body{margin:0;padding:0;background-color:#0C0D0E;color:#1A1A1A;}</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -61,164 +65,23 @@
   "image": "/assets/images/hero-towers.webp"
 }
 </script>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script id="tailwind-config">
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "onyx": "#0C0D0E",
-            "onyx-deep": "#08090A",
-            "onyx-surface": "#141517",
-            "onyx-card": "#181A1D",
-            "onyx-border": "#25272B",
-            "alabaster": "#FAFAF7",
-            "alabaster-warm": "#F4F1EA",
-            "stone-champagne": "#E8E2D5",
-            "stone-border": "#D8D0C3",
-            "gold-trevita": "#C8A86B",
-            "gold-muted": "#B89758",
-            "gold-light": "#E2C889",
-            "charcoal": "#1A1A1A",
-            "charcoal-muted": "#4A4A4A",
-            "charcoal-subtle": "#707070"
-          },
-          fontFamily: {
-            serif: ["'Cormorant Garamond'", "Georgia", "serif"],
-            display: ["'Cormorant Garamond'", "Georgia", "serif"],
-            sans: ["'Manrope'", "sans-serif"],
-            body: ["'Manrope'", "sans-serif"]
-          },
-          letterSpacing: {
-            'widest-plus': '0.24em',
-            'monograph': '0.18em'
-          }
-        }
-      }
-    }
-  </script>
-<style>
-    @layer base {
-      html, body {
-        margin: 0;
-        padding: 0;
-        background-color: #0C0D0E;
-        color: #1A1A1A;
-        font-family: 'Manrope', sans-serif;
-      }
-    }
-    .font-cormorant { font-family: 'Cormorant Garamond', Georgia, serif; }
-    
-    /* Image Quality and Smooth Resampling */
-    img {
-      image-rendering: auto;
-    }
-
-    /* Refined Gold Shimmer and Accents */
-    .gold-shimmer {
-      background: linear-gradient(135deg, #C8A86B 0%, #F5E5C9 50%, #B89758 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    
-    .gold-border-gradient {
-      border-image: linear-gradient(to bottom right, #C8A86B, rgba(200, 168, 107, 0.2), #B89758) 1;
-    }
-
-    /* Subtle Floating Animations */
-    @keyframes subtleFloat {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-5px); }
-    }
-    .animate-float {
-      animation: subtleFloat 4s ease-in-out infinite;
-    }
-
-    /* Link and Hover Animations */
-    .nav-link-hover {
-      position: relative;
-    }
-    .nav-link-hover::after {
-      content: '';
-      position: absolute;
-      width: 0%;
-      height: 1px;
-      bottom: -4px;
-      left: 0;
-      background-color: #C8A86B;
-      transition: width 0.3s ease;
-    }
-    .nav-link-hover:hover::after {
-      width: 100%;
-    }
-    
-    .custom-scroll::-webkit-scrollbar { display: none; }
-
-    /* GPU-Composited Scroll Reveal Animations */
-    .reveal-up {
-      opacity: 0;
-      transform: translate3d(0, 26px, 0);
-      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
-                  transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
-      will-change: opacity, transform;
-    }
-    .reveal-scale {
-      opacity: 0;
-      transform: scale(0.975) translate3d(0, 18px, 0);
-      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
-                  transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
-      will-change: opacity, transform;
-    }
-    .reveal-up.is-visible,
-    .reveal-scale.is-visible {
-      opacity: 1;
-      transform: none;
-      will-change: auto;
-    }
-    .reveal-delay-1 { transition-delay: 80ms; }
-    .reveal-delay-2 { transition-delay: 160ms; }
-    .reveal-delay-3 { transition-delay: 240ms; }
-    .reveal-delay-4 { transition-delay: 320ms; }
-    .reveal-delay-5 { transition-delay: 400ms; }
-
-    /* Non-blocking Hero Subtle Entrance */
-    @keyframes heroSettle {
-      from { transform: translate3d(0, 12px, 0); }
-      to { transform: translate3d(0, 0, 0); }
-    }
-    .hero-enter {
-      animation: heroSettle 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .reveal-up, .reveal-scale {
-        opacity: 1 !important;
-        transform: none !important;
-        transition: none !important;
-      }
-      .hero-enter, .animate-float {
-        animation: none !important;
-      }
-    }
-  </style>
 </head>
 <body class="bg-onyx text-charcoal antialiased selection:bg-gold-trevita selection:text-onyx">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-MZKBF4XM" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- STICKY ARCHITECTURAL ONYX & GOLD HEADER -->
-<header class="fixed top-0 inset-x-0 z-50 bg-onyx-deep/90 backdrop-blur-xl border-b border-white/10 transition-all duration-300" id="site-header">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 h-20 flex items-center justify-between gap-4 xl:gap-8"><div class="flex items-center gap-3 flex-shrink-0 cursor-default select-none"><div class="w-9 h-9 sm:w-10 sm:h-10 overflow-hidden rounded-sm flex items-center justify-center p-0.5 border border-gold-trevita/40 bg-onyx-surface"><img alt="TREVITA Emblem" class="w-full h-full object-contain filter drop-shadow" src="/assets/images/trevita-emblem.webp" width="160" height="147" loading="eager" decoding="sync"></div><div class="flex flex-col"><span class="font-cormorant text-xl sm:text-2xl tracking-[0.22em] font-medium text-alabaster leading-none uppercase">TREVITA</span><span class="text-[8px] sm:text-[9px] font-sans font-semibold tracking-widest-plus text-gold-trevita uppercase mt-1">Kondapur · Hyderabad</span></div><div class="h-6 w-px bg-white/15 hidden md:block"></div><div class="hidden md:flex items-center gap-2 pl-0.5"><div class="w-7 h-7 sm:w-8 sm:h-8 rounded-sm overflow-hidden flex items-center justify-center bg-white p-0.5 border border-gold-trevita/30 shadow-sm flex-shrink-0"><img alt="KONU Logo" class="w-full h-full object-contain filter contrast-105" src="/assets/images/konu-logo.webp" width="160" height="160" loading="eager" decoding="sync"></div><div class="flex flex-col"><span class="text-[8px] uppercase font-semibold tracking-wider text-gold-trevita leading-none">Marketing Partner</span><span class="font-cormorant text-xs sm:text-sm text-alabaster font-medium tracking-wide leading-tight">KONU</span></div></div></div><nav class="hidden xl:flex items-center gap-6 text-[11px] font-semibold tracking-monograph uppercase text-alabaster/70 flex-shrink-0"><a class="nav-link-hover hover:text-gold-light transition-colors pb-1" href="#overview">Overview</a><a class="nav-link-hover hover:text-gold-light transition-colors pb-1" href="#residences">Residences</a><a class="nav-link-hover hover:text-gold-light transition-colors pb-1" href="#lifestyle">Amenities</a><a class="nav-link-hover hover:text-gold-light transition-colors pb-1" href="#location">Location</a><a class="nav-link-hover hover:text-gold-light transition-colors pb-1" href="#gallery">Gallery</a></nav><div class="flex items-center gap-3 sm:gap-4 flex-shrink-0"><a class="inline-flex items-center justify-center px-4 sm:px-5 py-2.5 bg-gold-trevita text-onyx text-[11px] font-bold uppercase tracking-widest hover:bg-gold-light transition-all duration-300 shadow-md shadow-gold-trevita/10 whitespace-nowrap" href="#enquiry">Schedule a Visit</a><button aria-label="Toggle Menu" class="xl:hidden p-2 text-alabaster focus:outline-none flex items-center justify-center hover:text-gold-trevita transition-colors" id="mobile-menu-btn"><span class="material-symbols-outlined text-2xl">menu</span></button></div></div>
+<header class="fixed top-0 inset-x-0 z-50 bg-onyx-deep/95 border-b border-white/10 transition-shadow duration-300" id="site-header">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 h-20 flex items-center justify-between gap-4 xl:gap-8"><div class="flex items-center gap-3 flex-shrink-0 cursor-default select-none"><div class="w-9 h-9 sm:w-10 sm:h-10 overflow-hidden rounded-sm flex items-center justify-center p-0.5 border border-gold-trevita/40 bg-onyx-surface"><img alt="TREVITA Emblem" class="w-full h-full object-contain filter drop-shadow" src="/assets/images/trevita-emblem.webp" width="160" height="147" loading="eager" decoding="async"></div><div class="flex flex-col"><span class="font-cormorant text-xl sm:text-2xl tracking-[0.22em] font-medium text-alabaster leading-none uppercase">TREVITA</span><span class="text-[8px] sm:text-[9px] font-sans font-semibold tracking-widest-plus text-gold-trevita uppercase mt-1">Kondapur · Hyderabad</span></div><div class="h-6 w-px bg-white/15 hidden md:block"></div><div class="hidden md:flex items-center gap-2 pl-0.5"><div class="w-7 h-7 sm:w-8 sm:h-8 rounded-sm overflow-hidden flex items-center justify-center bg-white p-0.5 border border-gold-trevita/30 shadow-sm flex-shrink-0"><img alt="KONU Logo" class="w-full h-full object-contain filter contrast-105" src="/assets/images/konu-logo.webp" width="160" height="160" loading="eager" decoding="async"></div><div class="flex flex-col"><span class="text-[8px] uppercase font-semibold tracking-wider text-gold-trevita leading-none">Marketing Partner</span><span class="font-cormorant text-xs sm:text-sm text-alabaster font-medium tracking-wide leading-tight">KONU</span></div></div></div><nav class="hidden xl:flex items-center gap-6 text-[11px] font-semibold tracking-monograph uppercase text-alabaster/70 flex-shrink-0"><a class="nav-link-hover hover:text-gold-light transition-colors pb-1" href="#overview">Overview</a><a class="nav-link-hover hover:text-gold-light transition-colors pb-1" href="#residences">Residences</a><a class="nav-link-hover hover:text-gold-light transition-colors pb-1" href="#lifestyle">Amenities</a><a class="nav-link-hover hover:text-gold-light transition-colors pb-1" href="#location">Location</a><a class="nav-link-hover hover:text-gold-light transition-colors pb-1" href="#gallery">Gallery</a></nav><div class="flex items-center gap-3 sm:gap-4 flex-shrink-0"><a class="inline-flex items-center justify-center px-4 sm:px-5 py-2.5 bg-gold-trevita text-onyx text-[11px] font-bold uppercase tracking-widest hover:bg-gold-light transition-all duration-300 shadow-md shadow-gold-trevita/10 whitespace-nowrap" href="#enquiry">Schedule a Visit</a><button aria-label="Toggle Menu" class="xl:hidden p-2 text-alabaster focus:outline-none flex items-center justify-center hover:text-gold-trevita transition-colors" id="mobile-menu-btn"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button></div></div>
 </header>
 <!-- Mobile Drawer -->
-<div class="fixed inset-0 z-40 bg-onyx-deep/98 backdrop-blur-2xl flex flex-col justify-center items-center gap-6 p-8 transition-all duration-300 opacity-0 pointer-events-none xl:hidden" id="mobile-menu"><button class="absolute top-6 right-6 text-gold-trevita p-2" id="mobile-close-btn"><span class="material-symbols-outlined text-3xl">close</span></button><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#overview">Overview</a><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#residences">The Residences</a><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#lifestyle">Lifestyle &amp; Amenities</a><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#skyline">Skyline Deck</a><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#living">Smarter Living</a><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#location">Location &amp; Map</a><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#gallery">Visual Gallery</a><a class="mt-4 px-8 py-3 bg-gold-trevita text-onyx text-xs font-bold tracking-widest uppercase mobile-nav-link" href="#enquiry">Book Private Preview</a></div>
+<div class="fixed inset-0 z-40 bg-onyx-deep/98 flex flex-col justify-center items-center gap-6 p-8 transition-opacity duration-200 opacity-0 pointer-events-none xl:hidden" id="mobile-menu"><button aria-label="Close Menu" class="absolute top-6 right-6 text-gold-trevita p-2" id="mobile-close-btn"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#overview">Overview</a><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#residences">The Residences</a><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#lifestyle">Lifestyle &amp; Amenities</a><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#skyline">Skyline Deck</a><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#living">Smarter Living</a><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#location">Location &amp; Map</a><a class="text-xl font-cormorant tracking-widest uppercase text-alabaster hover:text-gold-trevita mobile-nav-link" href="#gallery">Visual Gallery</a><a class="mt-4 px-8 py-3 bg-gold-trevita text-onyx text-xs font-bold tracking-widest uppercase mobile-nav-link" href="#enquiry">Book Private Preview</a></div>
 <main class="pt-20">
 <!-- ==================== SECTION 1: HERO (CINEMATIC NOIR & GOLD) ==================== -->
-<section class="relative w-full min-h-[92vh] flex flex-col justify-between overflow-hidden bg-onyx-deep"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-luminosity overflow-hidden" style="background-image: url(&quot;/assets/images/obsidian-grain-bg.webp&quot;); background-size: cover; background-position: center center; background-repeat: no-repeat; opacity: 0.2;"></div>
+<section class="relative w-full min-h-[92vh] flex flex-col justify-between overflow-hidden bg-onyx-deep">
 <!-- Architectural Hero Visual with Crisp Definition -->
 <div class="absolute inset-0 z-0 overflow-hidden">
-<img alt="TREVITA by Cybercity 3 Magnificent Towers" class="w-full h-full object-cover object-center scale-100 hover:scale-[1.02] transition-transform duration-[7000ms] ease-out brightness-95 contrast-105" decoding="sync" fetchpriority="high" height="768" loading="eager" src="/assets/images/hero-towers.webp" width="1376">
+<img alt="TREVITA by Cybercity 3 Magnificent Towers" class="w-full h-full object-cover object-center brightness-95 contrast-105" decoding="async" fetchpriority="high" height="768" loading="eager" sizes="100vw" src="/assets/images/hero-towers.webp" srcset="/assets/images/hero-towers-800.webp 800w, /assets/images/hero-towers.webp 1376w" width="1376">
 <!-- Noir Architectural Gradient Overlays -->
 <div class="absolute inset-0 bg-gradient-to-t from-onyx-deep via-onyx-deep/50 to-transparent"></div>
 <div class="absolute inset-0 bg-gradient-to-r from-onyx-deep/90 via-onyx-deep/40 to-transparent"></div>
@@ -228,8 +91,8 @@
 <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 w-full mt-auto pb-16 pt-28 hero-enter">
 <div class="max-w-3xl space-y-6">
 <!-- Location & Brand Tag -->
-<div class="inline-flex items-center gap-3 px-4 py-2 bg-onyx-surface/80 backdrop-blur-md border border-gold-trevita/30 text-gold-light shadow-xl">
-<span class="w-2 h-2 rounded-full bg-gold-trevita animate-pulse"></span>
+<div class="inline-flex items-center gap-3 px-4 py-2 bg-onyx-surface/90 border border-gold-trevita/30 text-gold-light shadow-xl">
+<span class="w-2 h-2 rounded-full bg-gold-trevita"></span>
 <span class="text-[11px] font-sans uppercase tracking-widest font-semibold">Opposite Botanical Garden, Kondapur, Hyderabad</span>
 </div>
 <!-- Headline -->
@@ -237,21 +100,21 @@
             True Luxury <br class="hidden sm:inline"><span class="italic font-normal text-gold-light">at Kondapur.</span>
 </h1>
 <!-- Supporting Text -->
-<p class="font-sans text-base sm:text-lg text-alabaster/80 font-light leading-relaxed max-w-2xl">Spacious 3 &amp; 4+ BHK homes surrounded by calm open spaces and world-class amenities in Kondapur, Hyderabad.</p><div class="inline-flex items-center gap-3 px-4 py-2 bg-onyx-surface/90 border border-gold-trevita/40 backdrop-blur-md shadow-lg"><span class="text-[11px] uppercase tracking-widest text-alabaster/70 font-sans">Base Price</span><span class="h-4 w-px bg-white/20"></span><span class="font-cormorant text-2xl text-gold-light font-medium tracking-wide">₹10,499 <span class="text-xs font-sans text-alabaster/60 uppercase tracking-wider">/ sft*</span></span></div>
+<p class="font-sans text-base sm:text-lg text-alabaster/80 font-light leading-relaxed max-w-2xl">Spacious 3 &amp; 4+ BHK homes surrounded by calm open spaces and world-class amenities in Kondapur, Hyderabad.</p><div class="inline-flex items-center gap-3 px-4 py-2 bg-onyx-surface/95 border border-gold-trevita/40 shadow-lg"><span class="text-[11px] uppercase tracking-widest text-alabaster/70 font-sans">Base Price</span><span class="h-4 w-px bg-white/20"></span><span class="font-cormorant text-2xl text-gold-light font-medium tracking-wide">₹10,499 <span class="text-xs font-sans text-alabaster/60 uppercase tracking-wider">/ sft*</span></span></div>
 <!-- CTAs -->
 <div class="pt-4 flex flex-wrap items-center gap-4 sm:gap-6">
-<a class="px-8 py-3.5 bg-gold-trevita text-onyx text-xs font-bold uppercase tracking-widest hover:bg-gold-light hover:text-charcoal transition-all duration-300 shadow-xl shadow-gold-trevita/10 border border-gold-trevita" href="#enquiry">
+<a class="px-8 py-3.5 bg-gold-trevita text-onyx text-xs font-bold uppercase tracking-widest hover:bg-gold-light hover:text-charcoal transition-colors duration-200 shadow-xl shadow-gold-trevita/10 border border-gold-trevita" href="#enquiry">
               Schedule a Private Visit
             </a>
-<a class="inline-flex items-center gap-2 px-6 py-3.5 bg-onyx-surface/80 border border-white/20 text-alabaster text-xs font-semibold uppercase tracking-widest hover:border-gold-trevita/60 hover:text-gold-light transition-all backdrop-blur-sm" href="#residences">
+<a class="inline-flex items-center gap-2 px-6 py-3.5 bg-onyx-surface/90 border border-white/20 text-alabaster text-xs font-semibold uppercase tracking-widest hover:border-gold-trevita/60 hover:text-gold-light transition-colors" href="#residences">
 <span>Explore Residences</span>
-<span class="material-symbols-outlined text-[16px] text-gold-trevita">arrow_downward</span>
+<svg class="w-4 h-4 text-gold-trevita shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
 </a>
 </div>
 </div>
 </div>
 <!-- Floating Architectural Stat Bar -->
-<div class="relative z-10 w-full border-t border-white/10 bg-onyx-deep/90 backdrop-blur-xl">
+<div class="relative z-10 w-full border-t border-white/10 bg-onyx-deep/95">
 <div class="max-w-7xl mx-auto px-6 lg:px-12 py-5 grid grid-cols-2 md:grid-cols-4 gap-6 text-alabaster">
 <div class="flex flex-col border-l border-white/10 pl-4 first:border-none first:pl-0">
 <span class="text-[10px] uppercase font-semibold tracking-monograph text-gold-trevita">Enclave Scale</span>
@@ -273,7 +136,7 @@
 </div>
 </section>
 <!-- ==================== SECTION 2: PROJECT INTRODUCTION (LUXURY WARM ALABASTER BEIGE) ==================== -->
-<section class="py-24 lg:py-32 bg-alabaster-warm relative border-b border-stone-border" id="overview"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-multiply overflow-hidden" style="background-image: url(&quot;/assets/images/stone-grain-bg.webp&quot;); background-size: 360px auto; background-repeat: repeat; opacity: 0.12;" data-stitch-orig-opacity="0.22"></div>
+<section class="perf-section py-24 lg:py-32 bg-alabaster-warm relative border-b border-stone-border" id="overview"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-multiply overflow-hidden" style="background-image: url(&quot;/assets/images/stone-grain-bg.webp&quot;); background-size: 360px auto; background-repeat: repeat; opacity: 0.12;" data-stitch-orig-opacity="0.22"></div>
 <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
 <!-- Editorial Lead -->
@@ -376,7 +239,7 @@
 </div>
 </section>
 <!-- ==================== SECTION 3: THE RESIDENCES (ARCHITECTURAL MIDNIGHT ONYX & GOLD) ==================== -->
-<section class="py-24 lg:py-32 bg-onyx-surface text-alabaster relative border-b border-onyx-border" id="residences"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-luminosity" style="background-image: url(&quot;/assets/images/obsidian-grain-bg.webp&quot;); background-size: cover; background-position: center center; background-repeat: repeat; opacity: 0.2;"></div>
+<section class="perf-section py-24 lg:py-32 bg-onyx-surface text-alabaster relative border-b border-onyx-border" id="residences"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-luminosity" style="background-image: url(&quot;/assets/images/obsidian-grain-bg.webp&quot;); background-size: cover; background-position: center center; background-repeat: repeat; opacity: 0.2;"></div>
 <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
 <div class="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-8 mb-16 pb-8 border-b border-white/10 reveal-up">
 <div class="max-w-2xl space-y-4">
@@ -399,13 +262,13 @@
 <img alt="Expansive living room opening to deep terrace with skyline views" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-1000" src="/assets/images/residences-living-terrace.webp" width="1376" height="768" loading="lazy" decoding="async">
 <div class="absolute inset-0 bg-gradient-to-t from-onyx-deep/95 via-onyx-deep/30 to-transparent"></div>
 <div class="absolute bottom-6 left-6 right-6 flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
-<div class="bg-onyx-deep/90 backdrop-blur-md p-6 max-w-xl border border-gold-trevita/30">
+<div class="bg-onyx-deep/90 p-6 max-w-xl border border-gold-trevita/30">
 <span class="text-[10px] font-semibold uppercase tracking-widest text-gold-light block mb-1">Continuous Indoor-Outdoor Horizon</span>
 <p class="font-cormorant text-2xl text-alabaster font-light">Up to 35-foot wide deep panoramic balconies</p>
 <p class="font-sans text-xs text-alabaster/70 mt-1 font-light leading-relaxed">Up to 35-foot wide balconies with open city and sunset views.</p>
 </div>
-<div class="inline-flex items-center gap-2 bg-onyx-surface/90 backdrop-blur-md px-4 py-2.5 border border-gold-trevita/40 text-gold-light text-xs font-medium">
-<span class="material-symbols-outlined text-[18px] text-gold-trevita">verified</span>
+<div class="inline-flex items-center gap-2 bg-onyx-surface/95 px-4 py-2.5 border border-gold-trevita/40 text-gold-light text-xs font-medium">
+<svg class="w-[18px] h-[18px] text-gold-trevita shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 2.4 3.4-.3.9 3.3 2.9 1.8-1.1 3.2 1.1 3.2-2.9 1.8-.9 3.3-3.4-.3L12 22l-2.4-2.4-3.4.3-.9-3.3-2.9-1.8 1.1-3.2-1.1-3.2 2.9-1.8.9-3.3 3.4.3L12 2z"/><path d="m9 12 2 2 4-4"/></svg>
 <span>100% Vaastu Compliant Planning</span>
 </div>
 </div>
@@ -483,7 +346,7 @@
 </div>
 </section>
 <!-- ==================== SECTION 4: LIFESTYLE AND AMENITIES (WARM STONE BEIGE WITH CRISP WHITE CARDS) ==================== -->
-<section class="py-24 lg:py-32 bg-[#F5F2EB] relative border-b border-stone-border" id="lifestyle"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-multiply overflow-hidden" style="background-image: url(&quot;/assets/images/stone-grain-bg.webp&quot;); background-size: 360px auto; background-repeat: repeat; opacity: 0.12;" data-stitch-orig-opacity="0.22"></div>
+<section class="perf-section py-24 lg:py-32 bg-[#F5F2EB] relative border-b border-stone-border" id="lifestyle"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-multiply overflow-hidden" style="background-image: url(&quot;/assets/images/stone-grain-bg.webp&quot;); background-size: 360px auto; background-repeat: repeat; opacity: 0.12;" data-stitch-orig-opacity="0.22"></div>
 <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
 <div class="max-w-3xl mb-16 space-y-4 reveal-up"><div class="inline-flex items-center gap-2.5 text-gold-muted"><span class="w-8 h-px bg-gold-trevita"></span><span class="text-[11px] font-semibold uppercase tracking-widest-plus text-gold-muted">Curated Infrastructure</span></div><h2 class="font-cormorant text-4xl sm:text-5xl lg:text-6xl text-charcoal font-light leading-tight">Everyday Comforts and <span class="italic text-gold-muted">Exclusive Spaces.</span></h2><p class="font-sans text-charcoal-muted text-base font-light">Over 60,000 sq.ft. of indoor and outdoor facilities designed for recreation, fitness, and family gatherings.</p></div>
 <!-- The Four Dedicated Amenity Zones -->
@@ -556,7 +419,7 @@
 <div class="pt-6 border-t border-white/10 mt-6">
 <a class="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-gold-light hover:text-alabaster transition-colors" href="#skyline">
 <span>Explore Skyline Deck Features</span>
-<span class="material-symbols-outlined text-[16px] text-gold-trevita">arrow_forward</span>
+<svg class="w-4 h-4 text-gold-trevita shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
 </a>
 </div>
 </div>
@@ -577,7 +440,7 @@
 </div>
 </section>
 <!-- ==================== SECTION 5: SKYLINE EXPERIENCE (DEEP NOIR ONYX & AMBIENT GOLD) ==================== -->
-<section class="py-24 lg:py-32 bg-onyx-deep text-alabaster relative border-b border-onyx-border" id="skyline"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-luminosity" style="background-image: url(&quot;/assets/images/obsidian-grain-bg.webp&quot;); background-size: cover; background-position: center center; background-repeat: repeat; opacity: 0.2;"></div>
+<section class="perf-section py-24 lg:py-32 bg-onyx-deep text-alabaster relative border-b border-onyx-border" id="skyline"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-luminosity" style="background-image: url(&quot;/assets/images/obsidian-grain-bg.webp&quot;); background-size: cover; background-position: center center; background-repeat: repeat; opacity: 0.2;"></div>
 <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
 <div class="max-w-3xl mb-16 space-y-4 reveal-up"><div class="inline-flex items-center gap-2.5 text-gold-trevita"><span class="w-8 h-px bg-gold-trevita"></span><span class="text-[11px] font-semibold uppercase tracking-widest-plus text-gold-light">Level 25 Crown · 140 Metres</span></div><h2 class="font-cormorant text-4xl sm:text-5xl lg:text-6xl text-alabaster font-light leading-tight">Life Above the City.</h2><p class="font-sans text-alabaster/80 text-base font-light">Experience Hyderabad from the rooftop with open-air movie nights, sky gardens, and evening lounges.</p></div>
 <!-- Featured Big Skyline Visuals Grid -->
@@ -614,7 +477,7 @@
 </div>
 </section>
 <!-- ==================== SECTION 6: SMARTER EVERYDAY LIVING (LIGHT LUXURY WARM STONE) ==================== -->
-<section class="py-24 lg:py-32 bg-[#FAFAF8] relative border-b border-stone-border" id="living"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-multiply overflow-hidden" style="background-image: url(&quot;/assets/images/stone-grain-bg.webp&quot;); background-size: 360px auto; background-repeat: repeat; opacity: 0.12;" data-stitch-orig-opacity="0.22"></div>
+<section class="perf-section py-24 lg:py-32 bg-[#FAFAF8] relative border-b border-stone-border" id="living"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-multiply overflow-hidden" style="background-image: url(&quot;/assets/images/stone-grain-bg.webp&quot;); background-size: 360px auto; background-repeat: repeat; opacity: 0.12;" data-stitch-orig-opacity="0.22"></div>
 <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
 <div class="max-w-3xl mb-16 space-y-4 reveal-up"><div class="inline-flex items-center gap-2.5 text-gold-muted"><span class="w-8 h-px bg-gold-trevita"></span><span class="text-[11px] font-semibold uppercase tracking-widest-plus text-gold-muted">Exclusive Resident Services</span></div><h2 class="font-cormorant text-4xl sm:text-5xl lg:text-6xl text-charcoal font-light leading-tight">Smart Features for <span class="italic text-gold-muted">Effortless Living.</span></h2><p class="font-sans text-charcoal-muted text-base font-light">Modern security and automated logistics built right into your daily routine.</p></div>
 <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
@@ -633,21 +496,21 @@
 <p class="font-sans text-sm text-charcoal-muted font-light leading-relaxed">AURM Automated Bank-Grade Lockers: A secure 24/7 automated locker facility inside your building, backed by biometric access and ₹1 Crore complimentary insurance coverage.</p>
 <div class="space-y-3 pt-2">
 <div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-gold-trevita text-xl mt-0.5">fingerprint</span>
+<svg class="w-5 h-5 text-gold-trevita mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12C2 6.5 6.5 2 12 2a10 10 0 0 1 8 4"/><path d="M5 19.5C5.5 18 6 15 6 12c0-.7.1-1.4.3-2"/><path d="M8.6 22c.6-2 1.4-4.7 1.4-10a2 2 0 1 1 4 0c0 1.4-.1 2.7-.3 4"/><path d="M12 22c.7-2 1.3-4.5 1.8-7"/><path d="M18 12c0 3-.5 5.8-1.5 8.5"/><path d="M22 12c0-1.5-.3-2.9-.8-4.2"/></svg>
 <div>
 <span class="text-xs font-semibold text-charcoal block">Multi-Factor Biometric Verification</span>
 <span class="text-xs text-charcoal-muted font-light">Three-factor authentication with strict weight-matching checks before and after retrieval.</span>
 </div>
 </div>
 <div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-gold-trevita text-xl mt-0.5">verified_user</span>
+<svg class="w-5 h-5 text-gold-trevita mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
 <div>
 <span class="text-xs font-semibold text-charcoal block">Built-in Insurance Cover</span>
 <span class="text-xs text-charcoal-muted font-light">Each vault comes insured by top-tier insurers such as TATA AIG for ₹1 Crore peace of mind.</span>
 </div>
 </div>
 <div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-gold-trevita text-xl mt-0.5">lock_clock</span>
+<svg class="w-5 h-5 text-gold-trevita mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="11" x="5" y="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1"/></svg>
 <div>
 <span class="text-xs font-semibold text-charcoal block">24/7 Contactless Access</span>
 <span class="text-xs text-charcoal-muted font-light">Discreet private access room within TREVITA whenever you need your treasured possessions.</span>
@@ -678,21 +541,21 @@
 <p class="font-sans text-sm text-charcoal-muted font-light leading-relaxed">Automated Parcel Delivery System: Smart contactless delivery vaults and internal automated parcel transport to securely store your packages.</p>
 <div class="space-y-3 pt-2">
 <div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-gold-trevita text-xl mt-0.5">vertical_align_top</span>
+<svg class="w-5 h-5 text-gold-trevita mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16"/><path d="M12 20V8"/><path d="m7 13 5-5 5 5"/></svg>
 <div>
 <span class="text-xs font-semibold text-charcoal block">Automated Vertical Transport</span>
 <span class="text-xs text-charcoal-muted font-light">Integrated conveyor robotics to transport packages seamlessly to dedicated tower locker hubs.</span>
 </div>
 </div>
 <div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-gold-trevita text-xl mt-0.5">notifications_active</span>
+<svg class="w-5 h-5 text-gold-trevita mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
 <div>
 <span class="text-xs font-semibold text-charcoal block">Instant Mobile Notification</span>
 <span class="text-xs text-charcoal-muted font-light">Digital OTP alerts sent straight to your phone as soon as your parcel is checked in.</span>
 </div>
 </div>
 <div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-gold-trevita text-xl mt-0.5">shield</span>
+<svg class="w-5 h-5 text-gold-trevita mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
 <div>
 <span class="text-xs font-semibold text-charcoal block">Zero Stranger Intrusion</span>
 <span class="text-xs text-charcoal-muted font-light">Complete barrier separation keeping outside delivery personnel strictly at the perimeter.</span>
@@ -709,7 +572,7 @@
 </div>
 </section>
 <!-- ==================== SECTION 7: LOCATION AND CONNECTIVITY (WARM ALABASTER) ==================== -->
-<section class="py-24 lg:py-32 bg-[#F7F5F0] relative border-b border-stone-border" id="location"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-multiply overflow-hidden" style="background-image: url(&quot;/assets/images/stone-grain-bg.webp&quot;); background-size: 360px auto; background-repeat: repeat; opacity: 0.12;" data-stitch-orig-opacity="0.22"></div>
+<section class="perf-section py-24 lg:py-32 bg-[#F7F5F0] relative border-b border-stone-border" id="location"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-multiply overflow-hidden" style="background-image: url(&quot;/assets/images/stone-grain-bg.webp&quot;); background-size: 360px auto; background-repeat: repeat; opacity: 0.12;" data-stitch-orig-opacity="0.22"></div>
 <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
 <div class="max-w-3xl mb-16 space-y-4 reveal-up">
 <div class="inline-flex items-center gap-2.5 text-gold-muted">
@@ -720,7 +583,7 @@
             Your Favourite Places, <br><span class="italic text-gold-muted">Closer to Home.</span>
 </h2>
 <div class="flex items-center gap-2 text-sm text-charcoal">
-<span class="material-symbols-outlined text-gold-trevita text-lg">pin_drop</span>
+<svg class="w-[18px] h-[18px] text-gold-trevita shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
 <span class="font-medium">Opposite Botanical Garden, Kondapur, Hyderabad</span>
 </div>
 </div>
@@ -740,7 +603,7 @@
 <!-- Nature & Greenery -->
 <div class="reveal-up reveal-delay-1 bg-white p-6 border border-stone-border shadow-sm">
 <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-muted mb-3">
-<span class="material-symbols-outlined text-lg text-gold-trevita">park</span>
+<svg class="w-[18px] h-[18px] text-gold-trevita shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-5 7h3l-4 7h12l-4-7h3Z"/><path d="M12 17v4"/></svg>
 <span>Nature &amp; Outdoor Sanctuaries</span>
 </div>
 <ul class="space-y-2 text-sm">
@@ -761,7 +624,7 @@
 <!-- Work & Tech Parks -->
 <div class="reveal-up reveal-delay-2 bg-white p-6 border border-stone-border shadow-sm">
 <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-muted mb-3">
-<span class="material-symbols-outlined text-lg text-gold-trevita">business_center</span>
+<svg class="w-[18px] h-[18px] text-gold-trevita shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
 <span>Commercial &amp; Tech Corridors</span>
 </div>
 <ul class="space-y-2 text-sm">
@@ -786,7 +649,7 @@
 <!-- Retail & Lifestyle -->
 <div class="reveal-up reveal-delay-3 bg-white p-6 border border-stone-border shadow-sm">
 <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-muted mb-3">
-<span class="material-symbols-outlined text-lg text-gold-trevita">local_mall</span>
+<svg class="w-[18px] h-[18px] text-gold-trevita shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
 <span>Retail &amp; Leisure</span>
 </div>
 <ul class="space-y-2 text-sm">
@@ -807,7 +670,7 @@
 <!-- Education & Healthcare -->
 <div class="reveal-up reveal-delay-4 bg-white p-6 border border-stone-border shadow-sm">
 <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-muted mb-3">
-<span class="material-symbols-outlined text-lg text-gold-trevita">medical_services</span>
+<svg class="w-[18px] h-[18px] text-gold-trevita shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="14" x="3" y="6" rx="2"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M12 10v6M9 13h6"/></svg>
 <span>Healthcare &amp; International Schools</span>
 </div>
 <ul class="space-y-2 text-sm">
@@ -830,7 +693,7 @@
 </div>
 </section>
 <!-- ==================== SECTION 8: GALLERY (DEEP ARCHITECTURAL NOIR) ==================== -->
-<section class="py-24 lg:py-32 bg-onyx-deep text-alabaster relative border-b border-onyx-border" id="gallery"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-luminosity" style="background-image: url(&quot;/assets/images/obsidian-grain-bg.webp&quot;); background-size: cover; background-position: center center; background-repeat: repeat; opacity: 0.2;"></div>
+<section class="perf-section py-24 lg:py-32 bg-onyx-deep text-alabaster relative border-b border-onyx-border" id="gallery"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-luminosity" style="background-image: url(&quot;/assets/images/obsidian-grain-bg.webp&quot;); background-size: cover; background-position: center center; background-repeat: repeat; opacity: 0.2;"></div>
 <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
 <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-12 reveal-up">
 <div>
@@ -932,7 +795,7 @@
 </div>
 </section>
 <!-- ==================== SECTION 9: FINAL ENQUIRY & FOOTER (ARCHITECTURAL ONYX & GOLD RIM) ==================== -->
-<section class="py-24 lg:py-32 bg-onyx-deep text-alabaster relative" id="enquiry"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-luminosity" style="background-image: url(&quot;/assets/images/obsidian-grain-bg.webp&quot;); background-size: cover; background-position: center center; background-repeat: repeat; opacity: 0.2;"></div>
+<section class="perf-section py-24 lg:py-32 bg-onyx-deep text-alabaster relative" id="enquiry"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-luminosity" style="background-image: url(&quot;/assets/images/obsidian-grain-bg.webp&quot;); background-size: cover; background-position: center center; background-repeat: repeat; opacity: 0.2;"></div>
 <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
 <!-- Left Column: Provenance & Details -->
@@ -973,17 +836,17 @@
 <p class="text-xs text-charcoal-muted font-normal mb-8">Enter your details to schedule your visit.</p>
 <div class="mb-6 flex flex-wrap items-center justify-between gap-2 w-full px-4 py-3 bg-[#E8E2D5] border border-onyx/20">
 <div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-onyx text-base">sell</span>
+<svg class="w-4 h-4 text-onyx shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2Z"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor" stroke="none"/></svg>
 <span class="text-[11px] uppercase tracking-wider text-onyx font-semibold">Inaugural Pricing</span>
 </div>
 <span class="font-cormorant text-xl text-onyx font-semibold tracking-wide">Base Price: ₹10,499 / sft*</span>
 </div>
 <form accept-charset="UTF-8" action="https://crm.zoho.in/crm/WebToLeadForm" class="space-y-6 crmWebToEntityForm" id="webform1320106000002826028" method="POST" name="WebToLeads1320106000002826028" onsubmit="return handleZohoFormSubmit(event, 'form-error')">
-<input name="xnQsjsdp" style="display:none;" type="hidden" value="d006961a50de0f07e179968f5aa7068c28ee4d69f7dd07dd368efe1049817452">
+<input name="xnQsjsdp" style="display:none;" type="hidden" value="4718a96853f65b85c4fd17f102b8383bc7e8bff19410e2acf9dcd1e9cb7cdaed">
 <input id="zc_gad" name="zc_gad" type="hidden" value="">
-<input name="xmIwtLD" style="display:none;" type="hidden" value="67d84751d9515b33ccfa8061b154679964a0a76441f33f878cae3881c9cd576c97da7b74980fa29261541731e7ed4197">
+<input name="xmIwtLD" style="display:none;" type="hidden" value="78d2f2e9cb41ab598dbef3fbc2e365a0532c643581916bb07bd37cd722ef87ae0357b1158213002b450ca2d7c3d4b78f">
 <input name="actionType" style="display:none;" type="hidden" value="TGVhZHM=">
-<input class="zoho-return-url" name="returnURL" style="display:none;" type="hidden" value="https://triveta-cyber-city.vercel.app/thank-you">
+<input class="zoho-return-url" name="returnURL" style="display:none;" type="hidden" value="https://konu.live/triveta/thank-you.html">
 <input name="aG9uZXlwb3Q" style="display:none;" tabindex="-1" type="text" value="">
 <input class="zoho-date-hidden" id="LEADCF131" name="LEADCF131" type="hidden" value="">
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -1041,7 +904,7 @@
 </section>
 </main>
 <!-- REFINED ARCHITECTURAL FOOTER (ONYX & GOLD) -->
-<footer class="bg-onyx-deep text-alabaster border-t border-white/10 py-16 relative overflow-hidden"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-luminosity" style="background-image: url(&quot;/assets/images/obsidian-grain-bg.webp&quot;); background-size: cover; background-position: center center; background-repeat: repeat; opacity: 0.2;"></div>
+<footer class="perf-section bg-onyx-deep text-alabaster border-t border-white/10 py-16 relative overflow-hidden"><div class="absolute inset-0 z-0 pointer-events-none mix-blend-luminosity" style="background-image: url(&quot;/assets/images/obsidian-grain-bg.webp&quot;); background-size: cover; background-position: center center; background-repeat: repeat; opacity: 0.2;"></div>
 <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
 <div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-white/10 reveal-up">
 <div class="md:col-span-5 space-y-4">
@@ -1084,22 +947,22 @@
 </div>
 </footer>
 <!-- POPUP PRIVATE PREVIEW MODAL (BLACK & WARM BEIGE) -->
-<div aria-labelledby="popup-modal-title" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm" id="popup-enquiry-modal" role="dialog">
+<div aria-labelledby="popup-modal-title" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80" id="popup-enquiry-modal" role="dialog">
 <div class="relative w-full max-w-lg max-h-[90vh] overflow-y-auto bg-[#F4F1EA] text-onyx border border-onyx/20 shadow-2xl p-6 sm:p-10">
 <div class="absolute top-0 left-0 right-0 h-1 bg-onyx"></div>
 <button aria-label="Close popup" class="absolute top-4 right-4 w-9 h-9 flex items-center justify-center border border-onyx/20 bg-[#FAFAF7] text-onyx hover:bg-onyx hover:text-[#FAFAF7] transition-colors" id="popup-close-btn" type="button">
-<span class="material-symbols-outlined text-lg leading-none">close</span>
+<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
 </button>
 <div class="pr-10 mb-6">
 <h3 class="font-cormorant text-3xl text-onyx font-normal" id="popup-modal-title">Book a Site Visit</h3>
 <p class="text-xs text-charcoal-muted mt-1 font-normal">Enter your details to schedule your visit.</p>
 </div>
 <form accept-charset="UTF-8" action="https://crm.zoho.in/crm/WebToLeadForm" class="space-y-4" id="popup-webform1320106000002826028" method="POST" name="PopupWebToLeads1320106000002826028" onsubmit="return handleZohoFormSubmit(event, 'popup-form-error')">
-<input name="xnQsjsdp" style="display:none;" type="hidden" value="d006961a50de0f07e179968f5aa7068c28ee4d69f7dd07dd368efe1049817452">
+<input name="xnQsjsdp" style="display:none;" type="hidden" value="4718a96853f65b85c4fd17f102b8383bc7e8bff19410e2acf9dcd1e9cb7cdaed">
 <input class="zoho-gad-sync" name="zc_gad" type="hidden" value="">
-<input name="xmIwtLD" style="display:none;" type="hidden" value="67d84751d9515b33ccfa8061b154679964a0a76441f33f878cae3881c9cd576c97da7b74980fa29261541731e7ed4197">
+<input name="xmIwtLD" style="display:none;" type="hidden" value="78d2f2e9cb41ab598dbef3fbc2e365a0532c643581916bb07bd37cd722ef87ae0357b1158213002b450ca2d7c3d4b78f">
 <input name="actionType" style="display:none;" type="hidden" value="TGVhZHM=">
-<input class="zoho-return-url" name="returnURL" style="display:none;" type="hidden" value="https://triveta-cyber-city.vercel.app/thank-you">
+<input class="zoho-return-url" name="returnURL" style="display:none;" type="hidden" value="https://konu.live/triveta/thank-you.html">
 <input name="aG9uZXlwb3Q" style="display:none;" tabindex="-1" type="text" value="">
 <input class="zoho-date-hidden" name="LEADCF131" type="hidden" value="">
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -1228,6 +1091,7 @@
     }
 
     // Zoho CRM WebToLeadForm Submission & Redirect
+    window._wFa_ajax_will_be_replaced = false;
     window._wfa_fstprtcken = window._wfa_fstprtcken || {};
     window._wfa_fstprtcken[1320106000002826028] = true;
 
@@ -1447,30 +1311,38 @@
     const revealEls = document.querySelectorAll('.reveal-up, .reveal-scale');
     if ('IntersectionObserver' in window) {
       const revealObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
+        for (let i = 0; i < entries.length; i++) {
+          const entry = entries[i];
           if (entry.isIntersecting) {
             entry.target.classList.add('is-visible');
             observer.unobserve(entry.target);
           }
-        });
-      }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+        }
+      }, { threshold: 0.05, rootMargin: '0px 0px 80px 0px' });
       revealEls.forEach(el => revealObserver.observe(el));
     } else {
       revealEls.forEach(el => el.classList.add('is-visible'));
     }
 
-    // Subtle Passive Header Elevation on Scroll
+    // rAF-Throttled Passive Header Elevation on Scroll (prevents redundant INP style recalcs)
     const siteHeader = document.getElementById('site-header');
     if (siteHeader) {
+      let headerElevated = false;
+      let scrollRafPending = false;
       window.addEventListener('scroll', () => {
-        if (window.scrollY > 36) {
-          siteHeader.classList.add('shadow-2xl', 'bg-onyx-deep/95');
-        } else {
-          siteHeader.classList.remove('shadow-2xl', 'bg-onyx-deep/95');
-        }
+        if (scrollRafPending) return;
+        scrollRafPending = true;
+        requestAnimationFrame(() => {
+          scrollRafPending = false;
+          const next = window.scrollY > 36;
+          if (next !== headerElevated) {
+            headerElevated = next;
+            siteHeader.classList.toggle('shadow-2xl', next);
+          }
+        });
       }, { passive: true });
     }
   </script>
   <!-- Zoho CRM WebForm Analytics Tracking -->
-  <script async id="wf_anal" src="https://crm.zohopublic.in/crm/WebFormAnalyticsServeServlet?rid=c6d9d7d56e76aa313168526c6137ef3ae9964c96724a77ba63825c71e476aef85215bb7c79d1ae1d33bbd2dabf50a92cgidf8008f21e4bb2a4b06a2d9220aa938a419b8aaa830ba0d97af140ce8a4b4ce39gid074f17a13f2e09b99efc2f60c874ad8278b0cd29cdc584b92f4b92f26ebb030fgide9d5057bfa19c5febca8c26ea8ea122037f1e803e30b5ba93ae60ddc24ab9848&tw=af0ad36d30a805d49746bd707257c592efa53cd21a767eb62c99be0168d6d155&version=v2"></script>
+  <script async id="wf_anal" src="https://crm.zohopublic.in/crm/WebFormAnalyticsServeServlet?rid=1620118d9d25c09dfcef9f2fd7450654c1a4930a77fed12362195eabe1ba407fb5f9da2cb172d8093ba5709b0fa4f38fgid724d339daadef8881c9f10a1c57fc05d29ba4865bdb381c93cc380ed6c7db40dgid8742841261f15593faeaea840f12754e9edf37d552dd4cbb3f53b4c0cf1959bfgidb98c8372b21ab0ff0113ef226e7fb3f4e024ef4c30c7476a10aa8c483c9654b1&tw=99f82c321fdee8e0cb92ff30e0fc7690f8632a377347380ba5cb4172aac5b9e5&version=v2"></script>
 </body></html>
