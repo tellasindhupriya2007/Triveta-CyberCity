@@ -11,6 +11,7 @@ const app = express();
 const PORT = Number(process.env.PORT) || 3000;
 const htmlPath = path.join(__dirname, 'code.html');
 const thankYouPath = path.join(__dirname, 'thank-you.html');
+const faviconPath = path.join(__dirname, 'assets', 'images', 'trevita-emblem.webp');
 
 function sendHtmlFile(req, res, filePath) {
   const html = fs.readFileSync(filePath);
@@ -27,12 +28,12 @@ function sendHtmlFile(req, res, filePath) {
   return res.send(html);
 }
 
-app.get('/robots.txt', (_req, res) => {
+app.get(['/robots.txt', '/triveta/robots.txt'], (_req, res) => {
   res.type('text/plain');
   res.send('User-agent: *\nAllow: /\nSitemap: /sitemap.xml\n');
 });
 
-app.get('/sitemap.xml', (req, res) => {
+app.get(['/sitemap.xml', '/triveta/sitemap.xml'], (req, res) => {
   const origin = `${req.protocol}://${req.get('host')}`;
   res.type('application/xml');
   res.send(`<?xml version="1.0" encoding="UTF-8"?>
@@ -46,18 +47,23 @@ app.get('/sitemap.xml', (req, res) => {
 });
 
 const stylesPath = path.join(__dirname, 'assets', 'styles.css');
+let cachedStylesMtime = 0;
 let cachedStyles = null;
 let cachedStylesGzip = null;
 
 function getStylesPayload() {
-  if (!cachedStyles && fs.existsSync(stylesPath)) {
-    cachedStyles = fs.readFileSync(stylesPath);
-    cachedStylesGzip = zlib.gzipSync(cachedStyles);
+  if (fs.existsSync(stylesPath)) {
+    const mtime = fs.statSync(stylesPath).mtimeMs;
+    if (!cachedStyles || mtime !== cachedStylesMtime) {
+      cachedStyles = fs.readFileSync(stylesPath);
+      cachedStylesGzip = zlib.gzipSync(cachedStyles);
+      cachedStylesMtime = mtime;
+    }
   }
   return { raw: cachedStyles, gzip: cachedStylesGzip };
 }
 
-app.get('/assets/styles.css', (req, res) => {
+app.get(['/assets/styles.css', '/triveta/assets/styles.css'], (req, res) => {
   const { raw, gzip } = getStylesPayload();
   if (!raw) {
     return res.status(404).send('Stylesheet not built');
@@ -73,18 +79,32 @@ app.get('/assets/styles.css', (req, res) => {
   return res.send(raw);
 });
 
-app.use(
-  '/assets/images',
-  express.static(path.join(__dirname, 'assets', 'images'), {
-    maxAge: '365d',
-    immutable: true,
-  })
-);
+app.get(['/favicon.ico', '/triveta/favicon.ico'], (_req, res) => {
+  if (!fs.existsSync(faviconPath)) {
+    return res.status(204).end();
+  }
+  res.setHeader('Content-Type', 'image/webp');
+  res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+  return res.sendFile(faviconPath);
+});
+
+const staticImagesMiddleware = express.static(path.join(__dirname, 'assets', 'images'), {
+  maxAge: '365d',
+  immutable: true,
+});
+app.use('/assets/images', staticImagesMiddleware);
+app.use('/triveta/assets/images', staticImagesMiddleware);
+
+// Enforce trailing slash on /triveta without matching /triveta/
+app.get(/^\/triveta$/, (_req, res) => res.redirect(301, '/triveta/'));
 
 app.all(/^\/(?:triveta\/)?thank-you(?:\.html)?\/?$/i, (req, res) => sendHtmlFile(req, res, thankYouPath));
-app.get('/code.html', (req, res) => sendHtmlFile(req, res, htmlPath));
-app.get('/', (req, res) => sendHtmlFile(req, res, htmlPath));
+app.get(['/', '/code.html', '/index.html', '/triveta/', '/triveta/code.html', '/triveta/index.html'], (req, res) =>
+  sendHtmlFile(req, res, htmlPath)
+);
+
 app.use(express.static(__dirname, { index: false }));
+app.use('/triveta', express.static(__dirname, { index: false }));
 app.use((req, res) => sendHtmlFile(req, res, htmlPath));
 
 app.listen(PORT, '0.0.0.0', () => {

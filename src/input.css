@@ -3,6 +3,10 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+
   html,
   body {
     margin: 0;
@@ -29,6 +33,28 @@ img {
 
 .gold-border-gradient {
   border-image: linear-gradient(to bottom right, #C8A86B, rgba(200, 168, 107, 0.2), #B89758) 1;
+}
+
+.bg-stone-grain {
+  background-image: url("images/stone-grain-bg.webp");
+  background-size: 360px auto;
+  background-repeat: repeat;
+  opacity: 0.12;
+}
+
+.bg-stone-grain-sm {
+  background-image: url("images/stone-grain-bg.webp");
+  background-size: 300px auto;
+  background-repeat: repeat;
+  opacity: 0.12;
+}
+
+.bg-obsidian-grain {
+  background-image: url("images/obsidian-grain-bg.webp");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: repeat;
+  opacity: 0.18;
 }
 
 @keyframes subtleFloat {
