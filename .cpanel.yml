@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - /bin/mkdir -p "$HOME/deployment-test"
+    - /bin/cp code.html "$HOME/deployment-test/index.html"
