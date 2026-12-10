@@ -1,0 +1,42 @@
+name: Deploy Triveta Live
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: triveta-live
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Prepare landing page
+        run: |
+          mkdir -p deploy
+          cp code.html deploy/index.html
+          cp thank-you.html deploy/thank-you.html
+          cp -R assets deploy/
+
+      - name: Deploy using secure FTPS
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          cd deploy
+          find . -type f -print0 | while IFS= read -r -d '' file; do
+            curl --fail --ssl-reqd \
+              --ftp-create-dirs \
+              --user "$FTP_USERNAME:$FTP_PASSWORD" \
+              --upload-file "$file" \
+              "ftp://$FTP_SERVER:21/${file#./}" || exit 1
+          done
