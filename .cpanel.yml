@@ -1,7 +1,7 @@
 ---
 deployment:
   tasks:
-    - /bin/mkdir -p "$HOME/public_html/triveta-preview"
-    - /bin/cp code.html "$HOME/public_html/triveta-preview/index.html"
-    - /bin/cp thank-you.html "$HOME/public_html/triveta-preview/thank-you.html"
-    - /bin/cp -R assets "$HOME/public_html/triveta-preview/"
+    - /bin/mkdir -p "$HOME/public_html/triveta"
+    - /bin/cp code.html "$HOME/public_html/triveta/index.html"
+    - /bin/cp thank-you.html "$HOME/public_html/triveta/thank-you.html"
+    - /bin/cp -R assets "$HOME/public_html/triveta/"
