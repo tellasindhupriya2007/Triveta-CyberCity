@@ -23,7 +23,9 @@ jobs:
         run: |
           mkdir -p deploy
           cp code.html deploy/index.html
+          cp code.html deploy/code.html
           cp thank-you.html deploy/thank-you.html
+          cp .htaccess deploy/.htaccess
           cp -R assets deploy/
 
       - name: Deploy using secure FTPS

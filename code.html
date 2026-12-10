@@ -1359,23 +1359,45 @@
       });
     });
 
-    // Popup Enquiry Modal (Pops up every 30 seconds with X close button)
-    const popupModal = document.getElementById('popup-enquiry-modal');
-    const popupCloseBtn = document.getElementById('popup-close-btn');
+    // Popup Enquiry Modal (First popup within 10 seconds on load/refresh, subsequent popups every 15 seconds after closing)
+    (function initTrevitaPopup() {
+      const popupModal = document.getElementById('popup-enquiry-modal');
+      const popupCloseBtn = document.getElementById('popup-close-btn');
+      if (!popupModal || !popupCloseBtn) return;
 
-    function openPopupModal() {
-      if (!popupModal) return;
-      popupModal.classList.remove('hidden');
-      popupModal.classList.add('flex');
-    }
+      let popupTimer = null;
 
-    function closePopupModal() {
-      if (!popupModal) return;
-      popupModal.classList.add('hidden');
-      popupModal.classList.remove('flex');
-    }
+      function openPopupModal() {
+        popupModal.classList.remove('hidden');
+        popupModal.classList.add('flex');
+      }
 
-    if (popupCloseBtn && popupModal) {
+      function schedulePopup(delayMs) {
+        if (popupTimer) clearTimeout(popupTimer);
+        popupTimer = setTimeout(() => {
+          const active = document.activeElement;
+          if (active && active.closest && active.closest('#webform1320106000002826028')) {
+            schedulePopup(15000);
+            return;
+          }
+          if (popupModal.classList.contains('hidden')) {
+            openPopupModal();
+          }
+        }, delayMs);
+      }
+
+      function closePopupModal() {
+        popupModal.classList.add('hidden');
+        popupModal.classList.remove('flex');
+        schedulePopup(15000);
+      }
+
+      function scheduleInitialPopup() {
+        const elapsed = typeof performance !== 'undefined' && typeof performance.now === 'function' ? performance.now() : 0;
+        const initialDelay = Math.max(1000, Math.round(9000 - elapsed));
+        schedulePopup(initialDelay);
+      }
+
       popupCloseBtn.addEventListener('click', closePopupModal);
       popupModal.addEventListener('click', (event) => {
         if (event.target === popupModal) {
@@ -1387,15 +1409,14 @@
           closePopupModal();
         }
       });
-
-      setInterval(() => {
-        const active = document.activeElement;
-        if (active && active.closest && active.closest('#webform1320106000002826028')) return;
-        if (popupModal.classList.contains('hidden')) {
-          openPopupModal();
+      window.addEventListener('pageshow', (event) => {
+        if (event.persisted && popupModal.classList.contains('hidden')) {
+          schedulePopup(9000);
         }
-      }, 30000);
-    }
+      });
+
+      scheduleInitialPopup();
+    })();
 
     // Dynamic Canonical URL
     const canonicalEl = document.getElementById('canonical-link');

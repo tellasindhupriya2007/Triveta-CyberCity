@@ -3,5 +3,7 @@ deployment:
   tasks:
     - /bin/mkdir -p "$HOME/public_html/triveta"
     - /bin/cp code.html "$HOME/public_html/triveta/index.html"
+    - /bin/cp code.html "$HOME/public_html/triveta/code.html"
     - /bin/cp thank-you.html "$HOME/public_html/triveta/thank-you.html"
+    - /bin/cp .htaccess "$HOME/public_html/triveta/.htaccess"
     - /bin/cp -R assets "$HOME/public_html/triveta/"
