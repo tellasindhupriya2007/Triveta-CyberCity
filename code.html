@@ -5,7 +5,7 @@
 <style>html,body{margin:0;padding:0;background-color:#0C0D0E;color:#1A1A1A;}</style>
 <link rel="icon" type="image/webp" href="assets/images/trevita-emblem.webp">
 <link rel="preload" as="image" type="image/webp" href="assets/images/hero-towers.webp" imagesrcset="assets/images/hero-towers-800.webp 799w, assets/images/hero-towers.webp 1376w" imagesizes="100vw" fetchpriority="high">
-<link rel="stylesheet" href="assets/styles.css?v=3">
+<link rel="stylesheet" href="assets/styles.css?v=4">
 <link href="https://fonts.googleapis.com" rel="preconnect">
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
@@ -833,7 +833,7 @@
 <div class="absolute top-0 left-0 right-0 h-1 bg-onyx"></div>
 <h3 class="font-cormorant text-3xl sm:text-4xl text-onyx font-normal mb-2">Book a Site Visit</h3>
 <p class="text-xs text-charcoal-muted font-normal mb-8">Enter your details to schedule your visit.</p>
-<form accept-charset="UTF-8" action="https://crm.zoho.in/crm/WebToLeadForm" class="space-y-6 crmWebToEntityForm" id="webform1320106000002826028" method="POST" name="WebToLeads1320106000002826028" onsubmit="return handleZohoFormSubmit(event, 'form-error')">
+<form accept-charset="UTF-8" action="https://crm.zoho.in/crm/WebToLeadForm" class="space-y-6 crmWebToEntityForm" id="webform1320106000002826028" method="POST" name="WebToLeads1320106000002826028" novalidate="" onsubmit="return handleZohoFormSubmit(event, 'form-error')">
 <input name="xnQsjsdp" style="display:none;" type="hidden" value="4718a96853f65b85c4fd17f102b8383bc7e8bff19410e2acf9dcd1e9cb7cdaed">
 <input id="zc_gad" name="zc_gad" type="hidden" value="">
 <input name="xmIwtLD" style="display:none;" type="hidden" value="78d2f2e9cb41ab598dbef3fbc2e365a0532c643581916bb07bd37cd722ef87ae0357b1158213002b450ca2d7c3d4b78f">
@@ -853,8 +853,12 @@
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
 <div class="space-y-1.5">
-<label class="text-[10px] uppercase font-semibold tracking-widest text-onyx block" for="Phone">Phone *</label>
-<input aria-label="Phone" aria-required="true" class="zoho-phone-input w-full bg-[#FAFAF7] border border-onyx/25 px-4 py-3 text-sm text-onyx placeholder-charcoal-subtle focus:border-onyx focus:ring-0 focus:outline-none transition-colors" id="Phone" inputmode="numeric" maxlength="10" minlength="10" name="Phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required="" title="Enter a 10-digit mobile number (numbers only)" type="tel">
+<label class="text-[10px] uppercase font-semibold tracking-widest text-onyx block" for="Phone">Phone (10 Digits) *</label>
+<div class="flex items-stretch">
+<span aria-hidden="true" class="inline-flex items-center px-3 bg-stone-champagne/60 border border-r-0 border-onyx/25 text-xs font-semibold text-onyx select-none">+91</span>
+<input aria-label="Phone" aria-required="true" autocomplete="tel-national" class="zoho-phone-input w-full bg-[#FAFAF7] border border-onyx/25 px-4 py-3 text-sm text-onyx placeholder-charcoal-subtle focus:border-onyx focus:ring-0 focus:outline-none transition-colors" id="Phone" inputmode="numeric" minlength="10" name="Phone" pattern="[6-9][0-9]{9}" placeholder="10-digit mobile number" required="" title="Enter a valid 10-digit mobile number (numbers only)" type="tel">
+</div>
+<p class="zoho-phone-hint text-[11px] text-charcoal-muted font-medium">0/10 digits · Numbers only</p>
 </div>
 <div class="space-y-1.5">
 <label class="text-[10px] uppercase font-semibold tracking-widest text-onyx block" for="Email">Email</label>
@@ -939,7 +943,7 @@
 </div>
 </footer>
 <!-- POPUP PRIVATE PREVIEW MODAL (BLACK & WARM BEIGE) -->
-<div aria-labelledby="popup-modal-title" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80" id="popup-enquiry-modal" role="dialog">
+<div aria-labelledby="popup-modal-title" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80" id="popup-enquiry-modal" role="dialog" style="z-index: 500;">
 <div class="relative w-full max-w-lg max-h-[90vh] overflow-y-auto bg-[#F4F1EA] text-onyx border border-onyx/20 shadow-2xl p-6 sm:p-10">
 <div class="absolute top-0 left-0 right-0 h-1 bg-onyx"></div>
 <button aria-label="Close popup" class="absolute top-4 right-4 w-9 h-9 flex items-center justify-center border border-onyx/20 bg-[#FAFAF7] text-onyx hover:bg-onyx hover:text-[#FAFAF7] transition-colors" id="popup-close-btn" type="button">
@@ -949,7 +953,7 @@
 <h3 class="font-cormorant text-3xl text-onyx font-normal" id="popup-modal-title">Book a Site Visit</h3>
 <p class="text-xs text-charcoal-muted mt-1 font-normal">Enter your details to schedule your visit.</p>
 </div>
-<form accept-charset="UTF-8" action="https://crm.zoho.in/crm/WebToLeadForm" class="space-y-4" id="popup-webform1320106000002826028" method="POST" name="PopupWebToLeads1320106000002826028" onsubmit="return handleZohoFormSubmit(event, 'popup-form-error')">
+<form accept-charset="UTF-8" action="https://crm.zoho.in/crm/WebToLeadForm" class="space-y-4" id="popup-webform1320106000002826028" method="POST" name="PopupWebToLeads1320106000002826028" novalidate="" onsubmit="return handleZohoFormSubmit(event, 'popup-form-error')">
 <input name="xnQsjsdp" style="display:none;" type="hidden" value="4718a96853f65b85c4fd17f102b8383bc7e8bff19410e2acf9dcd1e9cb7cdaed">
 <input class="zoho-gad-sync" name="zc_gad" type="hidden" value="">
 <input name="xmIwtLD" style="display:none;" type="hidden" value="78d2f2e9cb41ab598dbef3fbc2e365a0532c643581916bb07bd37cd722ef87ae0357b1158213002b450ca2d7c3d4b78f">
@@ -969,8 +973,12 @@
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div class="space-y-1">
-<label class="text-[10px] uppercase font-semibold tracking-widest text-onyx block" for="popupPhone">Phone *</label>
-<input aria-label="Phone" aria-required="true" class="zoho-phone-input w-full bg-[#FAFAF7] border border-onyx/25 px-3.5 py-2.5 text-sm text-onyx placeholder-charcoal-subtle focus:border-onyx focus:ring-0 focus:outline-none transition-colors" id="popupPhone" inputmode="numeric" maxlength="10" minlength="10" name="Phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required="" title="Enter a 10-digit mobile number (numbers only)" type="tel">
+<label class="text-[10px] uppercase font-semibold tracking-widest text-onyx block" for="popupPhone">Phone (10 Digits) *</label>
+<div class="flex items-stretch">
+<span aria-hidden="true" class="inline-flex items-center px-2.5 bg-stone-champagne/60 border border-r-0 border-onyx/25 text-xs font-semibold text-onyx select-none">+91</span>
+<input aria-label="Phone" aria-required="true" autocomplete="tel-national" class="zoho-phone-input w-full bg-[#FAFAF7] border border-onyx/25 px-3.5 py-2.5 text-sm text-onyx placeholder-charcoal-subtle focus:border-onyx focus:ring-0 focus:outline-none transition-colors" id="popupPhone" inputmode="numeric" minlength="10" name="Phone" pattern="[6-9][0-9]{9}" placeholder="10-digit mobile number" required="" title="Enter a valid 10-digit mobile number (numbers only)" type="tel">
+</div>
+<p class="zoho-phone-hint text-[11px] text-charcoal-muted font-medium">0/10 digits · Numbers only</p>
 </div>
 <div class="space-y-1">
 <label class="text-[10px] uppercase font-semibold tracking-widest text-onyx block" for="popupEmail">Email</label>
@@ -1006,6 +1014,27 @@
         </button>
 </div>
 </form>
+</div>
+</div>
+<!-- PHONE VERIFICATION & WARNING MODAL -->
+<div aria-labelledby="phone-verify-title" aria-modal="true" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-black/80" id="phone-verify-modal" role="dialog" style="z-index: 9999; display: none;">
+<div class="relative w-full max-w-sm bg-[#F4F1EA] text-onyx border border-onyx/30 shadow-2xl p-5 sm:p-7">
+<div class="absolute top-0 left-0 right-0 h-1 bg-onyx" id="phone-verify-bar"></div>
+<span class="text-[10px] uppercase font-bold tracking-widest text-gold-muted block mb-1" id="phone-verify-eyebrow">Mobile Verification</span>
+<h3 class="font-cormorant text-2xl sm:text-3xl text-onyx font-normal leading-snug" id="phone-verify-title">Confirm Your Mobile Number</h3>
+<p class="text-xs text-charcoal-muted mt-2 leading-relaxed" id="phone-verify-message"></p>
+<div class="hidden my-5 py-3.5 px-4 bg-[#FAFAF7] border border-onyx/20 text-center" id="phone-verify-number-box">
+<span class="text-[10px] uppercase tracking-widest text-charcoal-muted block mb-1">Entered Mobile Number</span>
+<span class="font-sans text-xl sm:text-2xl font-bold tracking-[0.12em] text-onyx" id="phone-verify-number-display">+91 00000 00000</span>
+</div>
+<div class="mt-6 flex flex-col-reverse sm:flex-row gap-3" id="phone-verify-actions">
+<button class="flex-1 py-3 px-4 border border-onyx/30 bg-[#FAFAF7] text-onyx text-xs font-bold uppercase tracking-widest hover:bg-stone-champagne/60 transition-colors" id="phone-verify-edit-btn" type="button">
+          Edit Number
+        </button>
+<button class="flex-1 py-3 px-4 bg-onyx text-[#FAFAF7] text-xs font-bold uppercase tracking-widest hover:bg-charcoal transition-colors border border-onyx" id="phone-verify-confirm-btn" type="button">
+          Yes, Confirm Number
+        </button>
+</div>
 </div>
 </div>
 <!-- SCRIPT FOR INTERACTIVE LOGIC (TABS, FILTERS, FORM) -->
@@ -1113,6 +1142,211 @@
       }
     }
 
+    const INVALID_DUMMY_PHONES = new Set([
+      '9876543210',
+      '6789012345',
+      '9999900000',
+      '9876598765',
+      '9898989898',
+      '9090909090'
+    ]);
+
+    function normalizeIndianPhone(raw) {
+      let digits = String(raw || '').replace(/\D/g, '');
+      if (digits.length >= 12 && digits.startsWith('91') && /^[6-9]/.test(digits.slice(2, 12))) {
+        digits = digits.slice(2, 12);
+      } else if (digits.length >= 11 && digits.startsWith('0') && /^[6-9]/.test(digits.slice(1, 11))) {
+        digits = digits.slice(1, 11);
+      } else {
+        digits = digits.slice(0, 10);
+      }
+      return digits;
+    }
+
+    function validateIndianPhone(raw) {
+      const digits = normalizeIndianPhone(raw);
+      if (!digits) {
+        return {
+          ok: false,
+          digits,
+          reason: 'Please enter your 10-digit mobile number (numbers only) before booking a visit.'
+        };
+      }
+      if (!/^\d{10}$/.test(digits)) {
+        return {
+          ok: false,
+          digits,
+          reason: `You entered ${digits.length} digit${digits.length === 1 ? '' : 's'}. Please fill in all 10 digits of your correct mobile number.`
+        };
+      }
+      if (!/^[6-9]\d{9}$/.test(digits)) {
+        return {
+          ok: false,
+          digits,
+          reason: 'Please enter a valid 10-digit Indian mobile number starting with 6, 7, 8, or 9.'
+        };
+      }
+      if (/^(\d)\1{9}$/.test(digits) || INVALID_DUMMY_PHONES.has(digits)) {
+        return {
+          ok: false,
+          digits,
+          reason: 'Please enter your real active 10-digit mobile number so our sales team can reach you.'
+        };
+      }
+      return { ok: true, digits };
+    }
+
+    function formatDisplayPhone(digits) {
+      return `+91 ${digits.slice(0, 5)} ${digits.slice(5)}`;
+    }
+
+    const phoneVerifyModal = document.getElementById('phone-verify-modal');
+    const phoneVerifyEyebrow = document.getElementById('phone-verify-eyebrow');
+    const phoneVerifyTitle = document.getElementById('phone-verify-title');
+    const phoneVerifyMessage = document.getElementById('phone-verify-message');
+    const phoneVerifyNumberBox = document.getElementById('phone-verify-number-box');
+    const phoneVerifyNumberDisplay = document.getElementById('phone-verify-number-display');
+    const phoneVerifyEditBtn = document.getElementById('phone-verify-edit-btn');
+    const phoneVerifyConfirmBtn = document.getElementById('phone-verify-confirm-btn');
+    const phoneVerifyBar = document.getElementById('phone-verify-bar');
+    let activePhoneVerifyState = null;
+
+    function closePhoneVerifyModal(focusInput) {
+      if (!phoneVerifyModal) return;
+      phoneVerifyModal.classList.add('hidden');
+      phoneVerifyModal.classList.remove('flex');
+      phoneVerifyModal.style.display = 'none';
+      const targetInput = activePhoneVerifyState ? activePhoneVerifyState.phoneInput : null;
+      activePhoneVerifyState = null;
+      if (focusInput && targetInput) {
+        setTimeout(() => {
+          targetInput.focus();
+          if (typeof targetInput.select === 'function') targetInput.select();
+        }, 30);
+      }
+    }
+
+    function showPhoneWarningModal(phoneInput, message) {
+      if (!phoneVerifyModal) return;
+      activePhoneVerifyState = { mode: 'error', phoneInput };
+      if (phoneVerifyBar) {
+        phoneVerifyBar.className = 'absolute top-0 left-0 right-0 h-1 bg-red-800';
+      }
+      if (phoneVerifyEyebrow) {
+        phoneVerifyEyebrow.textContent = 'Invalid Mobile Number';
+        phoneVerifyEyebrow.className = 'text-[10px] uppercase font-bold tracking-widest text-red-800 block mb-1';
+      }
+      if (phoneVerifyTitle) {
+        phoneVerifyTitle.textContent = 'Please Enter a Correct 10-Digit Number';
+      }
+      if (phoneVerifyMessage) {
+        phoneVerifyMessage.textContent = message;
+      }
+      if (phoneVerifyNumberBox) {
+        phoneVerifyNumberBox.classList.add('hidden');
+      }
+      if (phoneVerifyConfirmBtn) {
+        phoneVerifyConfirmBtn.classList.add('hidden');
+      }
+      if (phoneVerifyEditBtn) {
+        phoneVerifyEditBtn.textContent = 'Fill Correct Number';
+        phoneVerifyEditBtn.className = 'w-full py-3 px-4 bg-onyx text-[#FAFAF7] text-xs font-bold uppercase tracking-widest hover:bg-charcoal transition-colors border border-onyx';
+      }
+      phoneVerifyModal.classList.remove('hidden');
+      phoneVerifyModal.classList.add('flex');
+      phoneVerifyModal.style.display = 'flex';
+    }
+
+    function showPhoneConfirmModal(phoneInput, digits, submitErrorId) {
+      if (!phoneVerifyModal) return;
+      const form = phoneInput.closest('form');
+      activePhoneVerifyState = {
+        mode: 'confirm',
+        phoneInput,
+        form,
+        digits,
+        submitErrorId: submitErrorId || null
+      };
+      if (phoneVerifyBar) {
+        phoneVerifyBar.className = 'absolute top-0 left-0 right-0 h-1 bg-onyx';
+      }
+      if (phoneVerifyEyebrow) {
+        phoneVerifyEyebrow.textContent = 'Verify Contact Number';
+        phoneVerifyEyebrow.className = 'text-[10px] uppercase font-bold tracking-widest text-gold-muted block mb-1';
+      }
+      if (phoneVerifyTitle) {
+        phoneVerifyTitle.textContent = 'Confirm Your Mobile Number';
+      }
+      if (phoneVerifyMessage) {
+        phoneVerifyMessage.textContent = 'Please check and confirm that this is your active 10-digit mobile number so our KONU sales team can reach you.';
+      }
+      if (phoneVerifyNumberBox && phoneVerifyNumberDisplay) {
+        phoneVerifyNumberDisplay.textContent = formatDisplayPhone(digits);
+        phoneVerifyNumberBox.classList.remove('hidden');
+      }
+      if (phoneVerifyEditBtn) {
+        phoneVerifyEditBtn.textContent = 'Edit Number';
+        phoneVerifyEditBtn.className = 'flex-1 py-3 px-4 border border-onyx/30 bg-[#FAFAF7] text-onyx text-xs font-bold uppercase tracking-widest hover:bg-stone-champagne/60 transition-colors';
+      }
+      if (phoneVerifyConfirmBtn) {
+        phoneVerifyConfirmBtn.textContent = submitErrorId ? 'Confirm & Book Visit' : 'Yes, Confirm Number';
+        phoneVerifyConfirmBtn.classList.remove('hidden');
+      }
+      phoneVerifyModal.classList.remove('hidden');
+      phoneVerifyModal.classList.add('flex');
+      phoneVerifyModal.style.display = 'flex';
+    }
+
+    if (phoneVerifyEditBtn && phoneVerifyConfirmBtn && phoneVerifyModal) {
+      phoneVerifyEditBtn.addEventListener('click', () => {
+        if (activePhoneVerifyState && activePhoneVerifyState.form) {
+          delete activePhoneVerifyState.form.dataset.confirmedPhone;
+        }
+        closePhoneVerifyModal(true);
+      });
+
+      phoneVerifyConfirmBtn.addEventListener('click', () => {
+        if (!activePhoneVerifyState) return;
+        const { form, digits, phoneInput, submitErrorId } = activePhoneVerifyState;
+        if (form) {
+          form.dataset.confirmedPhone = digits;
+        }
+        updatePhoneHint(phoneInput, digits);
+        closePhoneVerifyModal(false);
+        if (submitErrorId && form) {
+          handleZohoFormSubmit({ preventDefault() {}, target: form }, submitErrorId);
+        }
+      });
+
+      document.addEventListener('keydown', (evt) => {
+        if (evt.key === 'Escape' && !phoneVerifyModal.classList.contains('hidden')) {
+          closePhoneVerifyModal(true);
+        }
+      });
+    }
+
+    function updatePhoneHint(phoneInput, digits) {
+      const container = phoneInput.closest('.space-y-1, .space-y-1\\.5');
+      const hint = container ? container.querySelector('.zoho-phone-hint') : null;
+      if (!hint) return;
+      const form = phoneInput.closest('form');
+      const isConfirmed = Boolean(form && form.dataset.confirmedPhone === digits && digits.length === 10);
+
+      if (digits.length === 0) {
+        hint.textContent = '0/10 digits · Numbers only';
+        hint.className = 'zoho-phone-hint text-[11px] text-charcoal-muted font-medium';
+        return;
+      }
+      const check = validateIndianPhone(digits);
+      if (!check.ok) {
+        hint.textContent = `${digits.length}/10 digits · ${check.reason}`;
+        hint.className = 'zoho-phone-hint text-[11px] text-red-800 font-semibold';
+        return;
+      }
+      hint.textContent = isConfirmed ? '10/10 digits · Number confirmed' : '10/10 digits · Please confirm number';
+      hint.className = 'zoho-phone-hint text-[11px] text-emerald-800 font-semibold';
+    }
+
     function handleZohoFormSubmit(e, errorId) {
       e.preventDefault();
       const form = e.target;
@@ -1125,12 +1359,22 @@
 
       const firstName = firstNameEl ? firstNameEl.value.trim() : '';
       const lastName = lastNameEl ? lastNameEl.value.trim() : '';
-      const phone = phoneEl ? phoneEl.value.replace(/\D/g, '').slice(0, 10) : '';
+      const rawPhone = phoneEl ? phoneEl.value : '';
+      const phoneCheck = validateIndianPhone(rawPhone);
+      const phone = phoneCheck.digits;
       if (phoneEl && phoneEl.value !== phone) {
         phoneEl.value = phone;
       }
+      if (phoneEl) {
+        updatePhoneHint(phoneEl, phone);
+      }
       const email = emailEl ? emailEl.value.trim() : '';
 
+      if (!phoneCheck.ok) {
+        showFormError(errorId, phoneCheck.reason);
+        if (phoneEl) showPhoneWarningModal(phoneEl, phoneCheck.reason);
+        return false;
+      }
       if (!firstName) {
         showFormError(errorId, 'First Name cannot be empty.');
         if (firstNameEl) firstNameEl.focus();
@@ -1141,14 +1385,8 @@
         if (lastNameEl) lastNameEl.focus();
         return false;
       }
-      if (!phone) {
-        showFormError(errorId, 'Phone cannot be empty.');
-        if (phoneEl) phoneEl.focus();
-        return false;
-      }
-      if (!/^\d{10}$/.test(phone)) {
-        showFormError(errorId, 'Please enter a valid 10-digit phone number (numbers only).');
-        if (phoneEl) phoneEl.focus();
+      if (form.dataset.confirmedPhone !== phone && phoneEl) {
+        showPhoneConfirmModal(phoneEl, phone, errorId);
         return false;
       }
       if (email) {
@@ -1312,11 +1550,41 @@
       return false;
     }
 
-    // Strict numeric-only 10-digit enforcement on Phone inputs
+    // Strict numeric-only 10-digit enforcement, incomplete-number popup, and confirmation popup on Phone inputs
+    let suppressPhoneBlurWarning = false;
+    const popupCloseTrigger = document.getElementById('popup-close-btn');
+    if (popupCloseTrigger) {
+      popupCloseTrigger.addEventListener('pointerdown', () => {
+        suppressPhoneBlurWarning = true;
+        setTimeout(() => { suppressPhoneBlurWarning = false; }, 350);
+      });
+    }
+
     document.querySelectorAll('.zoho-phone-input').forEach(phoneInput => {
+      const form = phoneInput.closest('form');
+      const errorBoxId = form && form.id === 'popup-webform1320106000002826028' ? 'popup-form-error' : 'form-error';
+
       phoneInput.addEventListener('keydown', (evt) => {
+        if (evt.key === 'Enter') {
+          evt.preventDefault();
+          const cleaned = normalizeIndianPhone(phoneInput.value);
+          const check = validateIndianPhone(cleaned);
+          if (!check.ok) {
+            showFormError(errorBoxId, check.reason);
+            showPhoneWarningModal(phoneInput, check.reason);
+            return;
+          }
+          if (form && form.dataset.confirmedPhone !== cleaned) {
+            showPhoneConfirmModal(phoneInput, cleaned, null);
+            return;
+          }
+          if (form) {
+            handleZohoFormSubmit({ preventDefault() {}, target: form }, errorBoxId);
+          }
+          return;
+        }
         if (evt.ctrlKey || evt.metaKey || evt.altKey) return;
-        const allowedKeys = ['Backspace', 'Delete', 'Tab', 'Escape', 'Enter', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End'];
+        const allowedKeys = ['Backspace', 'Delete', 'Tab', 'Escape', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End'];
         if (allowedKeys.includes(evt.key)) return;
         if (!/^\d$/.test(evt.key)) {
           evt.preventDefault();
@@ -1327,10 +1595,57 @@
           evt.preventDefault();
         }
       });
+
+      phoneInput.addEventListener('beforeinput', (evt) => {
+        if (evt.inputType === 'insertText' && evt.data && /[^0-9]/.test(evt.data)) {
+          evt.preventDefault();
+        }
+      });
+
       phoneInput.addEventListener('input', () => {
-        const cleaned = phoneInput.value.replace(/\D/g, '').slice(0, 10);
+        const cleaned = normalizeIndianPhone(phoneInput.value);
         if (phoneInput.value !== cleaned) {
           phoneInput.value = cleaned;
+        }
+        if (form && form.dataset.confirmedPhone && form.dataset.confirmedPhone !== cleaned) {
+          delete form.dataset.confirmedPhone;
+          delete phoneInput.dataset.promptedPhone;
+        }
+        if (cleaned.length < 10) {
+          delete phoneInput.dataset.promptedPhone;
+        }
+        updatePhoneHint(phoneInput, cleaned);
+
+        const check = validateIndianPhone(cleaned);
+        if (cleaned.length === 10) {
+          if (check.ok) {
+            hideFormError(errorBoxId);
+            if ((!form || form.dataset.confirmedPhone !== cleaned) && phoneInput.dataset.promptedPhone !== cleaned) {
+              phoneInput.dataset.promptedPhone = cleaned;
+              showPhoneConfirmModal(phoneInput, cleaned, null);
+            }
+          } else {
+            showFormError(errorBoxId, check.reason);
+            if (phoneInput.dataset.warnedPhone !== cleaned) {
+              phoneInput.dataset.warnedPhone = cleaned;
+              showPhoneWarningModal(phoneInput, check.reason);
+            }
+          }
+        } else {
+          delete phoneInput.dataset.warnedPhone;
+        }
+      });
+
+      phoneInput.addEventListener('blur', (evt) => {
+        if (suppressPhoneBlurWarning) return;
+        if (evt.relatedTarget && evt.relatedTarget.id === 'popup-close-btn') return;
+        if (evt.relatedTarget && evt.relatedTarget.type === 'submit') return;
+        if (phoneVerifyModal && !phoneVerifyModal.classList.contains('hidden')) return;
+        const cleaned = normalizeIndianPhone(phoneInput.value);
+        if (cleaned.length > 0 && cleaned.length < 10) {
+          const check = validateIndianPhone(cleaned);
+          showFormError(errorBoxId, check.reason);
+          showPhoneWarningModal(phoneInput, check.reason);
         }
       });
     });
@@ -1376,7 +1691,9 @@
         if (popupTimer) clearTimeout(popupTimer);
         popupTimer = setTimeout(() => {
           const active = document.activeElement;
-          if (active && active.closest && active.closest('#webform1320106000002826028')) {
+          const isEditingForm = Boolean(active && active.closest && active.closest('#webform1320106000002826028'));
+          const isVerifyOpen = Boolean(phoneVerifyModal && !phoneVerifyModal.classList.contains('hidden'));
+          if (isEditingForm || isVerifyOpen) {
             schedulePopup(15000);
             return;
           }
